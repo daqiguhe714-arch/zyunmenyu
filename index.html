@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>メニュー選択</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", sans-serif;
+      background: #ffffff;
+      color: #333;
+    }
+    header {
+      background: #ffffff;
+      padding: 20px;
+      text-align: center;
+      border-bottom: 2px solid #e5e5e5;
+    }
+    h1 {
+      margin: 0;
+      font-size: 28px;
+      font-weight: bold;
+    }
+    .menu-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 40px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .menu-card {
+      background: #fafafa;
+      padding: 25px;
+      border-radius: 14px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+      transition: 0.3s ease;
+      border: 1px solid #eee;
+      cursor: pointer;
+    }
+    .menu-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+    }
+    .menu-card h2 {
+      font-size: 22px;
+      margin-bottom: 10px;
+      color: #333;
+    }
+    .menu-card p {
+      font-size: 15px;
+      color: #666;
+      margin-bottom: 5px;
+    }
+    #imageViewer {
+      max-width: 900px;
+      margin: 40px auto;
+      text-align: center;
+    }
+    #imageViewer img {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+  </style>
+  <script>
+    function showImage(src) {
+      const viewer = document.getElementById('imageViewer');
+      viewer.innerHTML = `<img src='${src}'>`;
+      viewer.scrollIntoView({ behavior: 'smooth' });
+    }
+  </script>
+</head>
+<body>
+  <header>
+    <h1>メニュー選択ページ</h1>
+  </header>
+
+  <div class="menu-container">
+    <a class="menu-card" href="tabehoudai.html">
+      <h2>食べ放題</h2>
+      <p>お手軽・スタンダード・じゅん・プレミアム</p>
+    </a>
+    <a class="menu-card" href="tanpin.html">
+      <h2>単品</h2>
+      <p>アラカルトはこちら</p>
+    </a>
+    <a class="menu-card" href="course.html">
+      <h2>コース</h2>
+      <p>彩・雅の２コース</p>
+    </a>
+    <a class="menu-card" href="lunch.html">
+      <h2>ランチ</h2>
+      <p>昼限定のお得メニュー</p>
+    </div>
+  </div>
+
+  
+</body>
+</html>
